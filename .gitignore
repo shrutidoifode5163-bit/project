@@ -1,0 +1,18 @@
+# SQLite database files (generated locally via database/init_db.php)
+database/*.sqlite
+database/*.sqlite3
+database/*.db
+database/*.sqlite-journal
+database/*.sqlite-wal
+database/*.sqlite-shm
+
+# Local logs and temporary files
+logs/*.log
+*.tmp
+*.bak
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
